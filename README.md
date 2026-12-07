@@ -25,11 +25,15 @@ Services are presented on the homepage and contact page: website design, respons
 
 Images currently in `images/`:
 
-- `Image1.jpg` is the current homepage image. See [HERO_image.md](./HERO_image.md) for a generation prompt for its replacement.
+- `Image1.jpg` is the current homepage image, showing collaborators reviewing a website together. See [HERO_image.md](./HERO_image.md) for a generation prompt for a future replacement.
 - `member1.jpg` is Amos Lagat's profile photo.
 - `member2.jpg` is Blessing Wisdom's profile photo.
 
 The other team profiles use initials until their approved photos are available. When adding a portrait, place it in `images/` and update its profile in `about.html` with an image, a descriptive `alt` text, and a link to the full-size file. Replace the eighth member's placeholder name when confirmed.
+
+## Team role profiles
+
+The team page presents a proposed organizational role model, ordered by responsibility. Role titles and descriptions are illustrative rather than confirmed appointments; verify them with the team before presenting them as formal positions.
 
 ## Contact and location
 
