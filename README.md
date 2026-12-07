@@ -1,11 +1,11 @@
 # Alpha Tech
 
-Alpha Tech is a responsive web design and front-end development website based in Kakamega, Kenya.
+Alpha Tech is a web design and front-end development studio based in Kakamega, Kenya.
 
 ## Pages
 
 - `index.html` introduces Alpha Tech and features its services.
-- `about.html` introduces the team and includes their educational background.
+- `about.html` introduces the team and Alpha Tech's approach to its work.
 - `contact.html` provides the email contact, location, and a second services overview.
 
 ## Design direction
